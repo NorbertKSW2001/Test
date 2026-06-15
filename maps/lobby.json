@@ -1,0 +1,77 @@
+{
+  "name": "Lobby",
+  "tile_size": 32.0,
+  "width": 28.0,
+  "height": 18.0,
+  "spawn_room": "Lobby",
+  "rooms": [
+    {
+      "name": "Lobby",
+      "x": 3.0,
+      "y": 3.0,
+      "width": 22.0,
+      "height": 12.0
+    }
+  ],
+  "corridors": [],
+  "doorways": [],
+  "objects": [
+    {
+      "type": "lobby_table",
+      "x": 11.0,
+      "y": 7.0,
+      "width": 6.0,
+      "height": 2.0,
+      "blocks_vision": false
+    },
+    {
+      "type": "settings_console_placeholder",
+      "x": 21.0,
+      "y": 5.0,
+      "width": 2.0,
+      "height": 2.0,
+      "blocks_vision": true
+    }
+  ],
+  "interactables": [
+    {
+      "type": "RoleSettings",
+      "x": 21.0,
+      "y": 5.0,
+      "width": 2.0,
+      "height": 2.0,
+      "active": true,
+      "id": "role_settings_terminal"
+    }
+  ],
+  "spawn_points": [
+    {
+      "id": "lobby_spawn_local",
+      "room": "Lobby",
+      "group": "lobby",
+      "x": 7.5,
+      "y": 6.5
+    },
+    {
+      "id": "lobby_spawn_static_2",
+      "room": "Lobby",
+      "group": "lobby",
+      "x": 8.8,
+      "y": 6.5
+    },
+    {
+      "id": "lobby_spawn_static_3",
+      "room": "Lobby",
+      "group": "lobby",
+      "x": 7.5,
+      "y": 8.0
+    },
+    {
+      "id": "lobby_spawn_static_4",
+      "room": "Lobby",
+      "group": "lobby",
+      "x": 8.8,
+      "y": 8.0
+    }
+  ]
+}

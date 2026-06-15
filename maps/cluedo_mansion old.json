@@ -1,0 +1,73 @@
+{
+  "name": "Cluedo Mansion",
+  "tile_size": 16,
+  "width": 48,
+  "height": 34,
+  "spawn_room": "Hall",
+  "rooms": [
+    { "name": "Study", "x": 3, "y": 3, "width": 8, "height": 5 },
+    { "name": "Hall", "x": 15, "y": 3, "width": 12, "height": 5 },
+    { "name": "Lounge", "x": 31, "y": 3, "width": 8, "height": 5 },
+    { "name": "Library", "x": 3, "y": 12, "width": 8, "height": 6 },
+    { "name": "Billiard Room", "x": 15, "y": 12, "width": 8, "height": 6 },
+    { "name": "Dining Room", "x": 27, "y": 12, "width": 12, "height": 6 },
+    { "name": "Conservatory", "x": 3, "y": 22, "width": 10, "height": 6 },
+    { "name": "Ballroom", "x": 17, "y": 22, "width": 14, "height": 6 },
+    { "name": "Kitchen", "x": 35, "y": 22, "width": 8, "height": 6 }
+  ],
+  "corridors": [
+    { "x": 12, "y": 4, "width": 2, "height": 4 },
+    { "x": 28, "y": 4, "width": 2, "height": 4 },
+    { "x": 12, "y": 13, "width": 2, "height": 4 },
+    { "x": 24, "y": 13, "width": 2, "height": 4 },
+    { "x": 14, "y": 23, "width": 2, "height": 4 },
+    { "x": 32, "y": 23, "width": 2, "height": 4 },
+    { "x": 5, "y": 9, "width": 33, "height": 2 },
+    { "x": 5, "y": 19, "width": 35, "height": 2 }
+  ],
+  "doorways": [
+    { "room": "Study", "x": 11, "y": 4, "width": 1, "height": 3 },
+    { "room": "Hall", "x": 14, "y": 4, "width": 1, "height": 3 },
+    { "room": "Hall", "x": 27, "y": 4, "width": 1, "height": 3 },
+    { "room": "Lounge", "x": 30, "y": 4, "width": 1, "height": 3 },
+    { "room": "Study", "x": 5, "y": 8, "width": 2, "height": 1 },
+    { "room": "Hall", "x": 20, "y": 8, "width": 2, "height": 1 },
+    { "room": "Lounge", "x": 35, "y": 8, "width": 2, "height": 1 },
+    { "room": "Library", "x": 11, "y": 14, "width": 1, "height": 2 },
+    { "room": "Billiard Room", "x": 14, "y": 14, "width": 1, "height": 2 },
+    { "room": "Billiard Room", "x": 23, "y": 14, "width": 1, "height": 2 },
+    { "room": "Dining Room", "x": 26, "y": 14, "width": 1, "height": 2 },
+    { "room": "Library", "x": 6, "y": 18, "width": 2, "height": 1 },
+    { "room": "Billiard Room", "x": 19, "y": 18, "width": 2, "height": 1 },
+    { "room": "Dining Room", "x": 34, "y": 18, "width": 2, "height": 1 },
+    { "room": "Conservatory", "x": 13, "y": 24, "width": 1, "height": 2 },
+    { "room": "Ballroom", "x": 16, "y": 24, "width": 1, "height": 2 },
+    { "room": "Ballroom", "x": 31, "y": 24, "width": 1, "height": 2 },
+    { "room": "Kitchen", "x": 34, "y": 24, "width": 1, "height": 2 },
+    { "room": "Conservatory", "x": 6, "y": 28, "width": 2, "height": 1 },
+    { "room": "Ballroom", "x": 23, "y": 28, "width": 2, "height": 1 },
+    { "room": "Kitchen", "x": 38, "y": 28, "width": 2, "height": 1 },
+    { "room": "Library", "x": 5, "y": 11, "width": 2, "height": 1 },
+    { "room": "Dining Room", "x": 34, "y": 11, "width": 2, "height": 1 }
+  ],
+  "objects": [
+    { "type": "desk", "x": 5, "y": 4, "width": 3, "height": 2, "blocks_vision": true },
+    { "type": "bookshelf", "x": 8, "y": 4, "width": 2, "height": 1, "blocks_vision": true },
+    { "type": "sofa", "x": 18, "y": 4, "width": 4, "height": 1, "blocks_vision": false },
+    { "type": "console", "x": 23, "y": 4, "width": 2, "height": 1, "blocks_vision": true },
+    { "type": "armchair", "x": 33, "y": 4, "width": 2, "height": 2, "blocks_vision": false },
+    { "type": "bookshelf", "x": 5, "y": 13, "width": 1, "height": 4, "blocks_vision": true },
+    { "type": "billiard_table", "x": 17, "y": 14, "width": 4, "height": 2, "blocks_vision": false },
+    { "type": "dining_table", "x": 30, "y": 14, "width": 6, "height": 3, "blocks_vision": false },
+    { "type": "greenhouse_table", "x": 5, "y": 24, "width": 3, "height": 2, "blocks_vision": false },
+    { "type": "grand_piano", "x": 20, "y": 24, "width": 4, "height": 3, "blocks_vision": true },
+    { "type": "kitchen_island", "x": 37, "y": 24, "width": 4, "height": 2, "blocks_vision": true }
+  ],
+  "interactables":[
+    { "type": "lever", "x": 20, "y": 4, "width": 0.8, "height": 0.8, "active": true, "id": "lever_1" },
+    { "type": "lever", "x": 18, "y": 4, "width": 0.8, "height": 0.8, "active": true, "id": "lever_2" },
+    { "type": "lever", "x": 23, "y": 4, "width": 0.8, "height": 0.8, "active": true, "id": "lever_3" },
+    { "type": "lever", "x": 5, "y": 13, "width": 1, "height": 1, "active": true, "id": "lever_4" },
+    { "type": "lever", "x": 5, "y": 4, "width": 0.8, "height": 0.8, "active": true, "id": "lever_5" }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "name": "Fresh Mansion Spawn Test",
+  "tile_size": 32.0,
+  "width": 60.0,
+  "height": 38.0,
+  "spawn_room": "Lobby",
+  "rooms": [
+    {
+      "name": "Lobby",
+      "x": 4.0,
+      "y": 4.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    {
+      "name": "Workshop",
+      "x": 22.0,
+      "y": 4.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    {
+      "name": "Med Bay",
+      "x": 40.0,
+      "y": 4.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    {
+      "name": "Storage",
+      "x": 4.0,
+      "y": 16.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    {
+      "name": "Reactor",
+      "x": 22.0,
+      "y": 16.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    {
+      "name": "Security",
+      "x": 40.0,
+      "y": 16.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    {
+      "name": "Comms",
+      "x": 4.0,
+      "y": 28.0,
+      "width": 10.0,
+      "height": 7.0
+    },
+    {
+      "name": "Cafeteria",
+      "x": 22.0,
+      "y": 28.0,
+      "width": 10.0,
+      "height": 7.0
+    },
+    {
+      "name": "Navigation",
+      "x": 40.0,
+      "y": 28.0,
+      "width": 10.0,
+      "height": 7.0
+    }
+  ],
+  "corridors": [
+    {
+      "x": 14.0,
+      "y": 7.0,
+      "width": 8.0,
+      "height": 2.0
+    },
+    {
+      "x": 32.0,
+      "y": 7.0,
+      "width": 8.0,
+      "height": 2.0
+    },
+    {
+      "x": 14.0,
+      "y": 19.0,
+      "width": 8.0,
+      "height": 2.0
+    },
+    {
+      "x": 32.0,
+      "y": 19.0,
+      "width": 8.0,
+      "height": 2.0
+    },
+    {
+      "x": 14.0,
+      "y": 31.0,
+      "width": 8.0,
+      "height": 2.0
+    },
+    {
+      "x": 32.0,
+      "y": 31.0,
+      "width": 8.0,
+      "height": 2.0
+    },
+    {
+      "x": 8.0,
+      "y": 12.0,
+      "width": 2.0,
+      "height": 4.0
+    },
+    {
+      "x": 26.0,
+      "y": 12.0,
+      "width": 2.0,
+      "height": 4.0
+    },
+    {
+      "x": 44.0,
+      "y": 12.0,
+      "width": 2.0,
+      "height": 4.0
+    },
+    {
+      "x": 8.0,
+      "y": 24.0,
+      "width": 2.0,
+      "height": 4.0
+    },
+    {
+      "x": 26.0,
+      "y": 24.0,
+      "width": 2.0,
+      "height": 4.0
+    },
+    {
+      "x": 44.0,
+      "y": 24.0,
+      "width": 2.0,
+      "height": 4.0
+    }
+  ],
+  "doorways": [
+    {
+      "room": "Lobby",
+      "x": 13.0,
+      "y": 7.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Workshop",
+      "x": 22.0,
+      "y": 7.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Workshop",
+      "x": 31.0,
+      "y": 7.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Med Bay",
+      "x": 40.0,
+      "y": 7.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Storage",
+      "x": 13.0,
+      "y": 19.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Reactor",
+      "x": 22.0,
+      "y": 19.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Reactor",
+      "x": 31.0,
+      "y": 19.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Security",
+      "x": 40.0,
+      "y": 19.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Comms",
+      "x": 13.0,
+      "y": 31.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Cafeteria",
+      "x": 22.0,
+      "y": 31.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Cafeteria",
+      "x": 31.0,
+      "y": 31.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Navigation",
+      "x": 40.0,
+      "y": 31.0,
+      "width": 1.0,
+      "height": 2.0
+    },
+    {
+      "room": "Lobby",
+      "x": 8.0,
+      "y": 11.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Storage",
+      "x": 8.0,
+      "y": 16.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Storage",
+      "x": 8.0,
+      "y": 23.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Comms",
+      "x": 8.0,
+      "y": 28.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Workshop",
+      "x": 26.0,
+      "y": 11.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Reactor",
+      "x": 26.0,
+      "y": 16.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Reactor",
+      "x": 26.0,
+      "y": 23.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Cafeteria",
+      "x": 26.0,
+      "y": 28.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Med Bay",
+      "x": 44.0,
+      "y": 11.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Security",
+      "x": 44.0,
+      "y": 16.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Security",
+      "x": 44.0,
+      "y": 23.0,
+      "width": 2.0,
+      "height": 1.0
+    },
+    {
+      "room": "Navigation",
+      "x": 44.0,
+      "y": 28.0,
+      "width": 2.0,
+      "height": 1.0
+    }
+  ],
+  "objects": [
+    {
+      "type": "table",
+      "x": 7.0,
+      "y": 6.0,
+      "width": 3.0,
+      "height": 2.0,
+      "blocks_vision": false
+    },
+    {
+      "type": "crate",
+      "x": 25.0,
+      "y": 6.0,
+      "width": 2.0,
+      "height": 2.0,
+      "blocks_vision": true
+    },
+    {
+      "type": "med_scanner",
+      "x": 43.0,
+      "y": 6.0,
+      "width": 3.0,
+      "height": 2.0,
+      "blocks_vision": false
+    },
+    {
+      "type": "shelf",
+      "x": 7.0,
+      "y": 18.0,
+      "width": 2.0,
+      "height": 4.0,
+      "blocks_vision": true
+    },
+    {
+      "type": "reactor_core",
+      "x": 25.0,
+      "y": 18.0,
+      "width": 4.0,
+      "height": 4.0,
+      "blocks_vision": true
+    },
+    {
+      "type": "console_bank",
+      "x": 43.0,
+      "y": 18.0,
+      "width": 3.0,
+      "height": 2.0,
+      "blocks_vision": true
+    },
+    {
+      "type": "antenna",
+      "x": 7.0,
+      "y": 30.0,
+      "width": 2.0,
+      "height": 2.0,
+      "blocks_vision": false
+    },
+    {
+      "type": "cafeteria_table",
+      "x": 25.0,
+      "y": 30.0,
+      "width": 4.0,
+      "height": 2.0,
+      "blocks_vision": false
+    },
+    {
+      "type": "nav_console",
+      "x": 43.0,
+      "y": 30.0,
+      "width": 3.0,
+      "height": 2.0,
+      "blocks_vision": true
+    }
+  ],
+  "interactables": [
+    {
+      "type": "HoldTask",
+      "x": 11.0,
+      "y": 9.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "lobby_panel_01"
+    },
+    {
+      "type": "HoldTask",
+      "x": 29.0,
+      "y": 9.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "workshop_wires_01"
+    },
+    {
+      "type": "HoldTask",
+      "x": 47.0,
+      "y": 9.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "medbay_scan_01"
+    },
+    {
+      "type": "HoldTask",
+      "x": 11.0,
+      "y": 21.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "storage_sort_01"
+    },
+    {
+      "type": "HoldTask",
+      "x": 47.0,
+      "y": 21.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "security_logs_01"
+    },
+    {
+      "type": "HoldTask",
+      "x": 11.0,
+      "y": 32.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "comms_fix_01"
+    },
+    {
+      "type": "HoldTask",
+      "x": 47.0,
+      "y": 32.0,
+      "width": 1.0,
+      "height": 1.0,
+      "active": true,
+      "id": "navigation_route_01"
+    }
+  ],
+  "spawn_points": [
+    {
+      "id": "spawn_lobby",
+      "room": "Lobby",
+      "group": "match",
+      "x": 11.5,
+      "y": 9.5
+    },
+    {
+      "id": "spawn_workshop",
+      "room": "Workshop",
+      "group": "match",
+      "x": 29.5,
+      "y": 9.5
+    },
+    {
+      "id": "spawn_med_bay",
+      "room": "Med Bay",
+      "group": "match",
+      "x": 47.5,
+      "y": 9.5
+    },
+    {
+      "id": "spawn_storage",
+      "room": "Storage",
+      "group": "match",
+      "x": 11.5,
+      "y": 21.5
+    },
+    {
+      "id": "spawn_reactor",
+      "room": "Reactor",
+      "group": "match",
+      "x": 30.0,
+      "y": 22.5
+    },
+    {
+      "id": "spawn_security",
+      "room": "Security",
+      "group": "match",
+      "x": 47.5,
+      "y": 21.5
+    },
+    {
+      "id": "spawn_comms",
+      "room": "Comms",
+      "group": "match",
+      "x": 11.5,
+      "y": 32.5
+    },
+    {
+      "id": "spawn_cafeteria",
+      "room": "Cafeteria",
+      "group": "match",
+      "x": 30.0,
+      "y": 32.5
+    },
+    {
+      "id": "spawn_navigation",
+      "room": "Navigation",
+      "group": "match",
+      "x": 47.5,
+      "y": 32.5
+    }
+  ]
+}
